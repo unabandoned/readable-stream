@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.9.0](https://github.com/unabandoned/readable-stream/compare/readable-stream-v4.8.6...readable-stream-v4.9.0) (2026-12-26)
+
+
+### Features
+
+* work with packages written for readable-stream 2 and 3 ([#48](https://github.com/unabandoned/readable-stream/issues/48)) ([7e9eeed](https://github.com/unabandoned/readable-stream/commit/7e9eeede747a69b5eb2cb2769c46b3a9785ae37b))
+
 ## [4.8.6](https://github.com/unabandoned/readable-stream/compare/readable-stream-v4.8.5...readable-stream-v4.8.6) (2026-10-09)
 
 
