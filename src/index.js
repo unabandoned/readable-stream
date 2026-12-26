@@ -36,6 +36,10 @@ if (Stream && process.env.READABLE_STREAM === 'disable') {
   const promises = require('../stream/promises')
   const originalDestroy = CustomStream.Readable.destroy
 
+  // readable-stream 2 and 3 were built on Node's own Stream, and packages such as compress-commons 4
+  // tell a stream apart with `instanceof require('stream').Stream`.
+  Object.setPrototypeOf(CustomStream.Stream.prototype, Stream.Stream.prototype)
+
   module.exports = CustomStream.Readable
 
   // Explicit export naming is needed for ESM
