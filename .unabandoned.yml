@@ -34,12 +34,16 @@ summary: >-
 why-forked: >-
   Forked to keep its dependency tree current — re-scoped onto the @unabandoned
   buffer/events builds — and carried past the last upstream release so Renovate
-  can track the tree for consumers.
+  can track the tree for consumers. It keeps the entry files that readable-stream
+  2 and 3 had (readable-stream/passthrough and so on) and Node's Stream as the
+  base class, so packages written for those versions can use it.
 
 status: active
 
 used-by:
   - consumer: "@unabandoned/stream-http"
     purpose: "Provides the readable/writable stream implementation the HTTP shim builds on."
+  - consumer: "archiver, tar-stream, bl, through2 and others written for 2.x and 3.x"
+    purpose: "Provides their streams, through an override in our projects."
 
 tags: [stream, readable, node-core-polyfill, browserify]

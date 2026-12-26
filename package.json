@@ -25,6 +25,11 @@
   "main": "lib/ours/index.js",
   "files": [
     "lib",
+    "readable.js",
+    "writable.js",
+    "duplex.js",
+    "transform.js",
+    "passthrough.js",
     "LICENSE",
     "README.md"
   ],
